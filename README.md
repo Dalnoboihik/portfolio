@@ -1,5 +1,5 @@
  <div align="center">
-**Коллекция моих простых работ на разных языках программирования**
+Коллекция моих простых работ на разных языках программирования
 
 [![Made with ❤️](https://img.shields.io/badge/Made%20with-%E2%9D%A4%EF%B8%8F-red?style=for-the-badge)](https://github.com)
 [![Open Source](https://img.shields.io/badge/Open%20Source-%E2%9C%94%EF%B8%8F-green?style=for-the-badge)](https://github.com)
