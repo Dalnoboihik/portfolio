@@ -1,19 +1,13 @@
-import random
-import string
+import random 
 
-print("Генератор случайных паролей")
+simvol = '+-/*!&$#?=@<>abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890'
+kol = input('Количество паролей:'+ "\n")
+dlina = input('Длина пароля:'+ "\n")
+kol = int(kol)
+dlina = int(dlina)
 
-
-function1 = random.choice(string.ascii_uppercase)
-function2 = random.randint(1, 500)
-function3 = random.choice(string.ascii_uppercase)
-function4 = random.choice(string.ascii_uppercase)
-function5 = random.choice(string.ascii_uppercase)
-function6 = random.choice(string.ascii_uppercase)
-function7 = random.choice(string.ascii_uppercase)
-function8 = random.randint(1, 500)
-function9 = random.choice(string.ascii_uppercase)
-function10 = random.choice(string.ascii_uppercase)
-function11 = random.randint(1, 500)
-
-print(f"Ваш пароль: {function1}{function2}{function3}{function4}{function5}{function6}{function7}{function8}{function9}{function10}{function11}")
+for n in range(kol):
+    password =''
+    for i in range(dlina):
+        password += random.choice(simvol)
+        print(password)
